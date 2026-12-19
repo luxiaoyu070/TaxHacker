@@ -51,4 +51,4 @@ Open your app -> Settings -> Backups -> Restore from a backup
 
 Upload your zip archive and click restore. After couple of seconds it must show you import stats.
 
-If import fails with an error about file size, go to [next.config.ts](./next.config.ts) and change `bodySizeLimit: "256mb"` to something bigger.
+If import fails with an error about file size, go to [next.config.ts](../next.config.ts) and change `bodySizeLimit: "256mb"` to something bigger.
